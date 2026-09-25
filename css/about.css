@@ -255,6 +255,49 @@
     margin-bottom: 0.3rem !important;
 }
 
+.timeline-context {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.45rem 0 !important;
+}
+
+.timeline-context span {
+    padding: 0.22rem 0.55rem;
+    border: 1px solid rgba(37, 99, 235, 0.2);
+    border-radius: 999px;
+    background: rgba(37, 99, 235, 0.08);
+    color: #1d4ed8;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+.timeline-context .context-current {
+    border-color: rgba(5, 150, 105, 0.22);
+    background: rgba(5, 150, 105, 0.09);
+    color: #047857;
+}
+
+.timeline-context .context-parallel {
+    border-color: rgba(124, 58, 237, 0.22);
+    background: rgba(124, 58, 237, 0.09);
+    color: #6d28d9;
+}
+
+.timeline-context .context-practice {
+    border-color: rgba(37, 99, 235, 0.22);
+    background: rgba(37, 99, 235, 0.09);
+    color: #1d4ed8;
+}
+
+.timeline-context .context-service {
+    border-color: rgba(180, 83, 9, 0.24);
+    background: rgba(180, 83, 9, 0.1);
+    color: #b45309;
+}
+
 .learning-note {
     font-style: italic;
     color: #6b7280 !important;

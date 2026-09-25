@@ -4,9 +4,25 @@ function initMobileMenu() {
     const navMenu = document.querySelector('.nav-menu');
     
     if (menuToggle && navMenu) {
+        if (menuToggle.tagName !== 'BUTTON') {
+            if (!navMenu.id) navMenu.id = 'nav-menu';
+            menuToggle.setAttribute('role', 'button');
+            menuToggle.setAttribute('tabindex', '0');
+            menuToggle.setAttribute('aria-label', 'Abrir menú');
+            menuToggle.setAttribute('aria-controls', navMenu.id);
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.addEventListener('keydown', (event) => {
+                if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    menuToggle.click();
+                }
+            });
+        }
+
         menuToggle.addEventListener('click', () => {
-            menuToggle.classList.toggle('active');
-            navMenu.classList.toggle('active');
+            const isOpen = navMenu.classList.toggle('active');
+            menuToggle.classList.toggle('active', isOpen);
+            menuToggle.setAttribute('aria-expanded', String(isOpen));
         });
 
         // Cerrar menú al hacer clic en un enlace
@@ -14,6 +30,7 @@ function initMobileMenu() {
             link.addEventListener('click', () => {
                 menuToggle.classList.remove('active');
                 navMenu.classList.remove('active');
+                menuToggle.setAttribute('aria-expanded', 'false');
             });
         });
     }

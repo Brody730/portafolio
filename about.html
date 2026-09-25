@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sobre Mí | Mi Portafolio</title>
-    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/page-transitions.css">
     <link rel="stylesheet" href="css/about.css">
@@ -19,12 +19,12 @@
     <nav class="navbar">
         <div class="navbar-container">
             <a href="index.html" class="logo">Mi<span>Portafolio</span></a>
-            <div class="menu-toggle" id="mobile-menu">
+            <button class="menu-toggle" id="mobile-menu" type="button" aria-label="Abrir menú" aria-controls="nav-menu" aria-expanded="false">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
-            </div>
-            <ul class="nav-menu">
+            </button>
+            <ul class="nav-menu" id="nav-menu">
                 <li><a href="index.html" class="nav-link">Inicio</a></li>
                 <li><a href="about.html" class="nav-link active">Sobre Mí</a></li>
                 <li><a href="skills.html" class="nav-link">Habilidades</a></li>
@@ -45,7 +45,7 @@
                 <div class="about-content">
                     <div class="about-text">
                         <p>Soy César Jozet Cruz Ramírez, Ingeniero en Software y Sistemas Computacionales con experiencia en desarrollo de software empresarial, administración de sistemas Linux, automatización de procesos y operación de infraestructura en entornos productivos.</p>
-                        <p>Actualmente me desempeño como <strong>Ingeniero Senior de Software de I+D en OnAxis Consulting ERP</strong>, donde participo en análisis de requerimientos, desarrollo y mantenimiento de soluciones ERP críticas, debugging avanzado y gestión de bases de datos con PHP, MariaDB/MySQL, Bash y Python en entornos Linux.</p>
+                        <p>Actualmente me desempeño como <strong>Desarrollador de Software Junior Freelance</strong>, prestando servicios de desarrollo, automatización con Bash y Python, administración de Linux y despliegue de soluciones en producción.</p>
                         <p>Mi perfil técnico combina desarrollo backend, scripting, administración de bases de datos, integración de sistemas y operación de infraestructura cloud (AWS). Actualmente continúo especializándome en ciberseguridad ofensiva y seguridad de infraestructura.</p>
                     </div>
 
@@ -63,7 +63,7 @@
                         <div class="stat-item">
                             <i class="fas fa-graduation-cap"></i>
                             <h3>Experiencia</h3>
-                            <p>3+ años</p>
+                            <p>2+ años</p>
                         </div>
                     </div>
 
@@ -111,15 +111,25 @@
                     <h2>Experiencia Laboral</h2>
                     <div class="timeline">
 
-                        <!-- OnAxis Consulting ERP – Puesto actual -->
                         <div class="timeline-item">
-                            <span class="timeline-year">May 2026 - Presente</span>
-                            <h3>Ingeniero Senior de Software I+D</h3>
-                            <p class="timeline-company">OnAxis Consulting ERP</p>
+                            <span class="timeline-year">Jul 2026 - Actualidad</span>
+                            <h3>Desarrollador de Software Junior Freelance</h3>
+                            <p class="timeline-company">Freelance / Independiente · Remoto</p>
+                            <p class="timeline-context"><span class="context-current">Actualidad</span></p>
                             <p>
-                                Desarrollo y mantenimiento de soluciones ERP empresariales. Análisis de requerimientos,
-                                optimización de procesos, debugging avanzado y administración de bases de datos.
-                                Trabajo con PHP, MariaDB/MySQL, Bash y Python sobre entornos Linux.
+                                Desarrollo de software para clientes y proyectos, automatización de procesos con
+                                Bash y Python, administración de Linux y despliegue de soluciones en producción.
+                            </p>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span class="timeline-year">May 2026 - Jul 2026</span>
+                            <h3>Ingeniero de Software I+D</h3>
+                            <p class="timeline-company">OnAxis Consulting ERP</p>
+                            <p class="timeline-context"><span>Promoción interna</span><span>Fin de relación laboral</span></p>
+                            <p>
+                                Desarrollo y mantenimiento de soluciones ERP, análisis de requerimientos,
+                                debugging avanzado, optimización de procesos y administración de bases de datos.
                             </p>
                         </div>
 
@@ -128,76 +138,63 @@
                             <h3>Ingeniero de Software</h3>
                             <p class="timeline-company">OnAxis Consulting ERP</p>
                             <p>
-                                Desarrollo y soporte de sistemas ERP, implementación de mejoras, mantenimiento de
-                                módulos empresariales y resolución de incidencias técnicas. Colaboración en procesos
-                                backend, bases de datos y optimización de flujos operativos.
+                                Desarrollo y soporte de sistemas ERP, mantenimiento de módulos empresariales
+                                y resolución de incidencias técnicas.
                             </p>
                         </div>
 
-                        <!-- Tralix México -->
                         <div class="timeline-item">
                             <span class="timeline-year">Ago 2025 - Mar 2026</span>
                             <h3>Ingeniero de Mesa de Servicio N1</h3>
                             <p class="timeline-company">Tralix México</p>
+                            <p class="timeline-context"><span>Promoción interna</span></p>
                             <p>
-                                Administración y monitoreo de servidores Linux, análisis de incidencias,
-                                automatización mediante scripting en Bash y Python, soporte a infraestructura
-                                en entornos de alta disponibilidad.
+                                Administración y monitoreo de servidores Linux, automatización con Bash y
+                                Python, y soporte a infraestructura de alta disponibilidad.
                             </p>
                         </div>
 
                         <div class="timeline-item">
                             <span class="timeline-year">Mar 2025 - Ago 2025</span>
-                            <h3>Practicante Mesa de Servicio M1</h3>
+                            <h3>Practicante Mesa de Servicio</h3>
                             <p class="timeline-company">Tralix México</p>
+                            <p class="timeline-context"><span class="context-practice">Prácticas</span></p>
                             <p>
-                                Migración de sistema B2B empresarial entre versiones de servidores Linux.
-                                Validaciones operativas, troubleshooting, soporte técnico y continuidad de servicios.
+                                Migración de un sistema B2B entre versiones de servidores Linux, troubleshooting
+                                y continuidad operativa de servicios.
                             </p>
                         </div>
 
-                        <!-- Teteocan Technologies -->
                         <div class="timeline-item">
                             <span class="timeline-year">Jun 2025 - Oct 2025</span>
                             <h3>Director de Proyecto</h3>
                             <p class="timeline-company">Teteocan Technologies</p>
+                            <p class="timeline-context"><span class="context-parallel">Simultáneo con Tralix México</span></p>
                             <p>
-                                Conceptualización y planeación de juego móvil tipo TCG "tecno-azteca".
-                                Definición de ideas, estructura del proyecto, planeación técnica y organización
-                                del desarrollo durante fase de prototipado.
+                                Planeación del juego móvil TCG “tecno-azteca”, definición de estructura,
+                                planeación técnica y organización del desarrollo.
                             </p>
                         </div>
 
-                        <div class="timeline-item">
-                            <span class="timeline-year">May 2025 - Jun 2025</span>
-                            <h3>Becario de Desarrollo Web</h3>
-                            <p class="timeline-company">Teteocan Technologies</p>
-                            <p>
-                                Desarrollo web y mantenimiento de aplicaciones, colaborando en tareas
-                                frontend/backend y soporte técnico en proyectos internos.
-                            </p>
-                        </div>
-
-                        <!-- CFE -->
                         <div class="timeline-item">
                             <span class="timeline-year">Sep 2024 - Dic 2024</span>
-                            <h3>Programador de Sistemas</h3>
+                            <h3>Programador de Sistemas · Prácticas</h3>
                             <p class="timeline-company">Comisión Federal de Electricidad (CFE)</p>
+                            <p class="timeline-context"><span class="context-practice">Prácticas</span></p>
                             <p>
-                                Desarrollo de software, soporte técnico y administración de infraestructura.
-                                Cableado estructurado, instalación CCTV, mantenimiento de equipos y soporte
-                                general al área de tecnología y sistemas.
+                                Desarrollo de software, soporte técnico, cableado estructurado e instalación
+                                de servidores Ubuntu.
                             </p>
                         </div>
 
-                        <!-- CEB 5/13 -->
                         <div class="timeline-item">
                             <span class="timeline-year">Feb 2024 - Jul 2024</span>
-                            <h3>Auxiliar de TI</h3>
+                            <h3>Auxiliar de TI · Servicio social</h3>
                             <p class="timeline-company">CEB 5/13</p>
+                            <p class="timeline-context"><span class="context-service">Servicio social</span></p>
                             <p>
-                                Mantenimiento de hardware, soporte técnico y desarrollo de software.
-                                Implementación de página institucional y soporte general al área de TI.
+                                Mantenimiento de hardware, soporte técnico e implementación de una página
+                                web institucional.
                             </p>
                         </div>
 
@@ -281,7 +278,7 @@
                 <ul class="footer-contact">
                     <li><i class="fas fa-envelope"></i> <a href="mailto:imbestseth@gmail.com">imbestseth@gmail.com</a></li>
                     <li><i class="fas fa-phone"></i> <a href="tel:+527831120027">+52 783 112 0027</a></li>
-                    <li><i class="fas fa-map-marker-alt"></i> Querétaro, México</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Tuxpan, Veracruz</li>
                 </ul>
             </div>
             <div class="footer-social">
@@ -289,7 +286,7 @@
                 <div class="footer-social-links">
                     <a href="https://github.com/Brody730/" aria-label="GitHub"><i class="fab fa-github"></i></a>
                     <a href="https://www.linkedin.com/in/jozetramirez" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="https://x.com/ImJozzcr" aria-label="X"><i class="fab fa-x"></i></a>
+                    <a href="https://x.com/ImJozzcr" aria-label="X"><i class="fab fa-x-twitter"></i></a>
                 </div>
             </div>
         </div>
@@ -299,7 +296,5 @@
     </footer>
 
     <script src="js/main.js"></script>
-    <script src="js/animations.js"></script>
-    <script src="js/about.js"></script>
 </body>
 </html>
