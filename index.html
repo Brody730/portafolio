@@ -35,7 +35,7 @@
     <link rel="stylesheet" href="css/notifications.css">
     <link rel="stylesheet" href="css/contact-form.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
     <!-- Cursor personalizado -->
@@ -175,83 +175,11 @@
     <section class="projects-section" id="projects">
         <div class="container">
             <h2 class="section-title">Mis <span>Proyectos</span></h2>
-            <p class="section-subtitle">Una selección de trabajos recientes con impacto real en negocio y usuarios.</p>
-            <div class="projects-grid">
-                <div class="project-card animate-on-scroll">
-                    <div class="project-image">
-                        <div class="project-placeholder gradient-blue">
-                            <i class="fab fa-php"></i>
-                            <span>Gestión de Personal</span>
-                        </div>
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/estadia-unid/estadia" class="project-link" title="Ver en GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
-                                <a href="#" class="project-link" title="Ver sitio web"><i class="fas fa-external-link-alt"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>Plataforma de gestión de personal</h3>
-                        <p>Dashboard para operaciones diarias con métricas en tiempo real y automatización de reportes.</p>
-                        <p class="project-role"><strong>Rol:</strong> Front-end + integración API</p>
-                        <div class="project-tags">
-                            <span class="tag">PHP</span>
-                            <span class="tag">LINUX SERVER</span>
-                            <span class="tag">MariaDB</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card animate-on-scroll">
-                    <div class="project-image">
-                        <div class="project-placeholder gradient-green">
-                            <i class="fas fa-calculator"></i>
-                            <span>CotizadorPro</span>
-                        </div>
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/Brody730/cotizaciones" class="project-link" title="Ver en GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
-                                <a href="#" class="project-link" title="Ver sitio web"><i class="fas fa-external-link-alt"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>Pagina de cotizaciones</h3>
-                        <p>Landing optimizada para automatizar el proceso de cotizacion de algún proyecto.</p>
-                        <p class="project-role"><strong>Rol:</strong> Diseño UI + implementación</p>
-                        <div class="project-tags">
-                            <span class="tag">HTML</span>
-                            <span class="tag">CSS</span>
-                            <span class="tag">PHP</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card animate-on-scroll">
-                    <div class="project-image">
-                        <div class="project-placeholder gradient-teal">
-                            <i class="fas fa-building"></i>
-                            <span>TLATEC</span>
-                        </div>
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://tlatec.teteocan.com/?_gl=1*14w2u4m*_ga*MjExMDA5MzM2Ny4xNzY4NzYzODQw*_ga_M5MTQR2GYT*czE3Njg3NjM4NDAkbzEkZzAkdDE3Njg3NjM4NDAkajYwJGwwJGgw" class="project-link" title="Ver en GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
-                                <a href="#" class="project-link" title="Ver demo"><i class="fas fa-external-link-alt"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>TLATEC</h3>
-                        <p>Pagina realizada como freelance en equipo para la empresa Teteocan: Technologies</p>
-                        <p class="project-role"><strong>Rol:</strong> Front-end + integración API</p>
-                        <div class="project-tags">
-                            <span class="tag">HTML</span>
-                            <span class="tag">NODE.JS</span>
-                            <span class="tag">Bootstrap</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            <p class="section-subtitle">Apps reales que ya usan negocios, iglesias y equipos de trabajo. Abre cualquiera para ver capturas o la demo en vivo.</p>
+            <!-- Se llena desde js/projects-data.js (los proyectos con featured: true) -->
+            <div class="projects-grid" id="home-projects"></div>
             <div class="section-cta">
-                <a href="projects.html" class="btn btn-primary">Ver todos los proyectos</a>
+                <a href="projects.html" class="btn btn-primary" id="home-projects-cta">Ver todos los proyectos</a>
             </div>
         </div>
     </section>
@@ -450,6 +378,7 @@
 
     <script src="js/main.js"></script>
     <script src="js/navigation.js"></script>
+    <script src="js/projects-data.js"></script>
     <script src="js/projects.js"></script>
 </body>
 </html>

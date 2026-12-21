@@ -34,3 +34,14 @@ Lee el archivo [LICENSE](LICENSE) para conocer los permisos, condiciones y restr
 ---
 
 © 2025 Brody730. Todos los derechos reservados.
+
+## 🗂️ Cómo agregar o editar un proyecto
+
+Todos los proyectos salen de un solo archivo: [`js/projects-data.js`](js/projects-data.js).
+
+1. Copia uno de los objetos del arreglo `window.PROJECTS` y cambia sus datos.
+2. Pon las capturas en `assets/images/projects/` (WebP, ~1280 px de ancho; las de celular con `type: 'mobile'`).
+3. Con `featured: true` el proyecto aparece como caso de estudio en `projects.html` y en el inicio.
+4. Si la demo se puede abrir dentro de un iframe, pon `embed: true` para que salga la pestaña **Demo en vivo**.
+
+`projects.html#id-del-proyecto` abre directo la vista previa de ese proyecto (sirve para compartir un enlace).
