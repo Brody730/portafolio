@@ -3,173 +3,124 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contacto | Mi Portafolio</title>
-    <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/page-transitions.css">
-    <link rel="stylesheet" href="css/contact.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <title>Contacto | Jozet Ramírez</title>
+    <meta name="description" content="Escríbeme por WhatsApp, correo o el formulario. Respondo normalmente en uno o dos días.">
+    <meta name="author" content="César Jozet Cruz Ramírez">
+    <meta name="theme-color" content="#e4007c">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://brody730.github.io/portafolio/contact.html">
+    <meta property="og:title" content="Contacto | Jozet Ramírez">
+    <meta property="og:description" content="Escríbeme por WhatsApp, correo o el formulario. Respondo normalmente en uno o dos días.">
+    <meta property="og:image" content="https://brody730.github.io/portafolio/assets/images/jozet-portada.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/brand.css">
 </head>
 <body>
-    <!-- Cursor personalizado -->
-    <div class="custom-cursor"></div>
-
-    <!-- Menú de navegación -->
-    <nav class="navbar">
-        <div class="navbar-container">
-            <a href="index.html" class="logo">Mi<span>Portafolio</span></a>
-            <div class="menu-toggle" id="mobile-menu">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <nav class="site-nav" aria-label="Principal">
+        <div class="wrap">
+            <a href="index.html" class="brand" aria-label="Jozet, inicio">Jozet<b>.</b></a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Abrir menú"><span></span></button>
+            <div class="nav-panel" id="nav-panel">
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="projects.html">Proyectos</a></li>
+                    <li><a href="about.html">Sobre mí</a></li>
+                    <li><a href="skills.html">Habilidades</a></li>
+                    <li><a href="cv.html">CV</a></li>
+                </ul>
+                <a href="contact.html" class="btn btn-tinta nav-cta" aria-current="page"><i class="fas fa-comment-dots" aria-hidden="true"></i> Hablemos</a>
             </div>
-            <ul class="nav-menu">
-                <li><a href="index.html" class="nav-link">Inicio</a></li>
-                <li><a href="about.html" class="nav-link">Sobre Mí</a></li>
-                <li><a href="skills.html" class="nav-link">Habilidades</a></li>
-                <li><a href="projects.html" class="nav-link">Proyectos</a></li>
-                <li><a href="cv.html" class="nav-link">Mi CV</a></li>
-                <li><a href="contact.html" class="nav-link active">Contacto</a></li>
-            </ul>
         </div>
     </nav>
 
-    <!-- Sección de Contacto -->
-    <section class="contact-section">
-        <div class="container">
-            <h1 class="section-title">Contáct<span>ame</span></h1>
-            <p class="section-subtitle">¿Tienes un proyecto en mente o quieres trabajar juntos?</p>
-            <div class="contact-container">
-                <div class="contact-card contact-info">
-                    <h2 class="contact-card-title">Hablemos</h2>
-                    <p class="contact-card-text">Me entusiasma colaborar en proyectos que combinen creatividad y tecnología para generar impacto.</p>
+    <main id="contenido">
+        <header class="page-head">
+            <div class="wrap">
+                <h1>Hablemos de tu proyecto</h1>
+                <p class="lead">Escríbeme por donde te acomode. Respondo normalmente en uno o dos días.</p>
+            </div>
+        </header>
 
-                    <div class="info-list">
-                        <div class="info-item">
-                            <div class="info-icon">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <div class="info-content">
-                                <span class="info-label">Email</span>
-                                <a href="mailto:imbestseth@gmail.com">imbestseth@gmail.com</a>
-                            </div>
+        <section class="sec" style="padding-top:0">
+            <div class="wrap contact-grid">
+                <ul class="channels" aria-label="Formas de contacto">
+                    <li><a class="channel whats" href="https://wa.me/527831120027?text=Hola%20Jozet%2C%20vi%20tu%20portafolio%20y%20quiero%20platicar%20de%20un%20proyecto" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i><div><strong>WhatsApp</strong><span>La forma más rápida de llegar conmigo</span></div></a></li>
+                    <li><a class="channel" href="mailto:imbestseth@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i><div><strong>Correo</strong><span>imbestseth@gmail.com</span></div></a></li>
+                    <li><a class="channel" href="tel:+527831120027"><i class="fas fa-phone" aria-hidden="true"></i><div><strong>Teléfono</strong><span>+52 783 112 0027</span></div></a></li>
+                    <li><a class="channel" href="https://www.linkedin.com/in/jozetramirez" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in" aria-hidden="true"></i><div><strong>LinkedIn</strong><span>/in/jozetramirez</span></div></a></li>
+                    <li><a class="channel" href="https://github.com/Brody730" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i><div><strong>GitHub</strong><span>@Brody730</span></div></a></li>
+                    <li><div class="channel"><i class="fas fa-location-dot" aria-hidden="true"></i><div><strong>Tuxpan, Veracruz</strong><span>Trabajo de forma remota</span></div></div></li>
+                </ul>
+
+                <form class="contact-form" id="contact-form" novalidate>
+                    <h2>Mándame un mensaje</h2>
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="name">Tu nombre</label>
+                            <input type="text" id="name" name="name" autocomplete="name" required>
                         </div>
-
-                        <div class="info-item">
-                            <div class="info-icon">
-                                <i class="fas fa-phone"></i>
-                            </div>
-                            <div class="info-content">
-                                <span class="info-label">Teléfono</span>
-                                <a href="tel:+527831120027">+52 7831120027</a>
-                            </div>
-                        </div>
-
-                        <div class="info-item">
-                            <div class="info-icon">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <div class="info-content">
-                                <span class="info-label">Ubicación</span>
-                                <p>Tuxpan, Veracruz</p>
-                            </div>
+                        <div class="field">
+                            <label for="email">Tu correo</label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
                         </div>
                     </div>
-
-                    <div class="contact-social">
-                        <a href="https://www.linkedin.com/in/jozetramirez" class="social-link" target="_blank" rel="noreferrer" aria-label="LinkedIn">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                        <a href="https://github.com/Brody730/" class="social-link" target="_blank" rel="noreferrer" aria-label="GitHub">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://x.com/ImJozzcr" class="social-link" target="_blank" rel="noreferrer" aria-label="X (Twitter)">
-                            <i class="fab fa-x"></i>
-                        </a>
+                    <div class="field">
+                        <label for="subject">¿De qué se trata?</label>
+                        <input type="text" id="subject" name="subject" placeholder="Una app, un sistema, una página…">
                     </div>
-                </div>
-
-                <form id="contact-form" class="contact-card contact-form">
-                    <h2 class="contact-card-title">Envíame un mensaje</h2>
-                    <p class="contact-card-text">Cuéntame brevemente lo que necesitas y me pondré en contacto lo antes posible.</p>
-
-                    <div class="form-group">
-                        <label for="name">Nombre</label>
-                        <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+                    <div class="field">
+                        <label for="message">Cuéntame la idea</label>
+                        <textarea id="message" name="message" required placeholder="Qué necesitas, para quién es y para cuándo."></textarea>
                     </div>
-
-                    <div class="form-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" placeholder="Tu email" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="subject">Asunto</label>
-                        <input type="text" id="subject" name="subject" placeholder="Tema del mensaje">
-                    </div>
-
-                    <div class="form-group">
-                        <label for="message">Mensaje</label>
-                        <textarea id="message" name="message" rows="5" placeholder="Tu mensaje" required></textarea>
-                    </div>
-
-                    <!-- Botón de envío — contact.js maneja el submit vía Formspree -->
-                    <button type="submit" class="btn btn-primary form-submit">
-                        <i class="fas fa-paper-plane"></i> Enviar Mensaje
-                    </button>
-                    <a href="https://wa.me/527831120027?text=Hola,%20me%20gustaría%20contactarte%20desde%20tu%20página%20web." target="_blank" rel="noreferrer" class="btn btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Enviar por WhatsApp
-                    </a>
+                    <button type="submit" class="btn btn-rosa form-submit"><i class="fas fa-paper-plane" aria-hidden="true"></i> Enviar mensaje</button>
+                    <p class="form-note">El mensaje me llega directo al correo.</p>
                 </form>
             </div>
-
-            <div class="contact-map">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d119499.09114694342!2d-100.50539718808257!3d20.614724623570268!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d35b8fdc5b9255%3A0x97b094aa561b832f!2sSantiago%20de%20Quer%C3%A9taro%2C%20Qro.!5e0!3m2!1ses-419!2smx!4v1748445892383!5m2!1ses-419!2smx" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <footer class="site-footer">
-        <div class="container footer-container">
-            <div class="footer-brand">
-                <a href="index.html" class="footer-logo">Mi<span>Portafolio</span></a>
-                <p>Creo experiencias digitales centradas en el usuario, combinando diseño elegante y arquitectura escalable.</p>
-            </div>
-            <div class="footer-column">
-                <h3>Navegación</h3>
-                <ul class="footer-links">
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="about.html">Sobre Mí</a></li>
-                    <li><a href="skills.html">Habilidades</a></li>
-                    <li><a href="projects.html">Proyectos</a></li>
-                    <li><a href="cv.html">Mi CV</a></li>
-                    <li><a href="contact.html">Contacto</a></li>
-                </ul>
-            </div>
-            <div class="footer-column">
-                <h3>Contacto</h3>
-                <ul class="footer-contact">
-                    <li><i class="fas fa-envelope"></i> <a href="mailto:imbestseth@gmail.com">imbestseth@gmail.com</a></li>
-                    <li><i class="fas fa-phone"></i> <a href="tel:+527831120027">+52 783 112 0027</a></li>
-                    <li><i class="fas fa-map-marker-alt"></i> Tuxpan, Veracruz</li>
-                </ul>
-            </div>
-            <div class="footer-social">
-                <h3>Sígueme</h3>
-                <div class="footer-social-links">
-                    <a href="https://github.com/Brody730/" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/jozetramirez" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="https://x.com/ImJozzcr" aria-label="X"><i class="fab fa-x"></i></a>
+        <div class="wrap">
+            <div class="footer-top">
+                <div>
+                    <p class="footer-sign">Jozet<b>.</b></p>
+                    <p>Ingeniero de software en Tuxpan, Veracruz. Trabajo de forma remota con negocios y equipos que necesitan software que funcione.</p>
+                </div>
+                <div>
+                    <h3>Páginas</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="projects.html">Proyectos</a></li>
+                        <li><a href="about.html">Sobre mí</a></li>
+                        <li><a href="skills.html">Habilidades</a></li>
+                        <li><a href="cv.html">CV</a></li>
+                        <li><a href="contact.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Encuéntrame</h3>
+                    <ul>
+                        <li><a href="https://wa.me/527831120027?text=Hola%20Jozet%2C%20vi%20tu%20portafolio%20y%20quiero%20platicar%20de%20un%20proyecto" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp</a></li>
+                        <li><a href="mailto:imbestseth@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i> imbestseth@gmail.com</a></li>
+                        <li><a href="https://github.com/Brody730" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+                        <li><a href="https://www.linkedin.com/in/jozetramirez" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a></li>
+                        <li><a href="https://x.com/ImJozzcr" target="_blank" rel="noopener noreferrer"><i class="fab fa-x-twitter" aria-hidden="true"></i> X</a></li>
+                    </ul>
                 </div>
             </div>
-        </div>
-        <div class="footer-bottom">
-            &copy; <span id="footer-year">2025</span> Cesar Jozet Cruz Ramirez. Todos los derechos reservados.
+            <div class="footer-bottom">
+                <span>&copy; <span data-year>2026</span> César Jozet Cruz Ramírez</span>
+                <span>Hecho a mano en Tuxpan, Veracruz</span>
+            </div>
         </div>
     </footer>
-
-    <script src="js/main.js"></script>
+    <script src="js/site.js"></script>
     <script src="js/contact.js"></script>
 </body>
 </html>

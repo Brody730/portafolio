@@ -35,6 +35,12 @@ Lee el archivo [LICENSE](LICENSE) para conocer los permisos, condiciones y restr
 
 © 2025 Brody730. Todos los derechos reservados.
 
+## 🎨 Diseño
+
+- **Identidad:** rosa mexicano (`#e4007c`), azul tinta (`#0f1e3d`) y amarillo (`#ffc233`), con la tipografía Bricolage Grotesque.
+- **Estilos:** todo vive en [`css/brand.css`](css/brand.css) (colores, botones, navegación, pie y cada página). `projects.html` agrega `css/projects-showcase.css` y `cv.html` agrega `css/cv-style.css`.
+- **Comportamiento:** [`js/site.js`](js/site.js) maneja el menú móvil, la barra al hacer scroll y la animación de la portada.
+
 ## 🗂️ Cómo agregar o editar un proyecto
 
 Todos los proyectos salen de un solo archivo: [`js/projects-data.js`](js/projects-data.js).
