@@ -5,10 +5,10 @@
    ================================================================ */
 
 :root {
-    --ink: #0b1220;
-    --ink-2: #111a2e;
-    --ink-line: rgba(148, 163, 184, 0.16);
-    --muted: #64748b;
+    --ink: var(--tinta);
+    --ink-2: var(--tinta-2);
+    --ink-line: rgba(183, 193, 218, 0.16);
+    --muted: var(--gris);
     --radius-lg: 22px;
 }
 
@@ -21,8 +21,8 @@
     position: relative;
     padding: 150px 0 90px;
     background:
-        radial-gradient(900px 420px at 85% -10%, rgba(37, 99, 235, 0.45), transparent 70%),
-        radial-gradient(700px 380px at 0% 110%, rgba(245, 165, 36, 0.18), transparent 70%),
+        radial-gradient(900px 420px at 90% -10%, rgba(228, 0, 124, 0.55), transparent 70%),
+        radial-gradient(700px 380px at 0% 115%, rgba(255, 194, 51, 0.22), transparent 70%),
         var(--ink);
     color: #e2e8f0;
     overflow: hidden;
@@ -73,10 +73,10 @@
 
 .pj-hero h1 {
     margin: 1.4rem 0 1.1rem;
-    font-size: clamp(2.3rem, 5.4vw, 4.2rem);
-    line-height: 1.05;
-    font-weight: 700;
-    letter-spacing: -0.03em;
+    font-size: clamp(2.6rem, 6.4vw, 5.4rem);
+    line-height: 0.98;
+    font-weight: 800;
+    letter-spacing: -0.045em;
     color: #fff;
     max-width: 900px;
 }
@@ -228,16 +228,6 @@
 .pj-section-head p {
     max-width: 520px;
     color: var(--muted);
-}
-
-.pj-label {
-    display: block;
-    margin-bottom: 0.6rem;
-    font-size: 0.8rem;
-    font-weight: 600;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--primary-color);
 }
 
 /* ---------- MOCKUPS ---------- */
@@ -747,7 +737,7 @@
     border-radius: 28px;
     color: #e2e8f0;
     background:
-        radial-gradient(600px 300px at 100% 0%, rgba(37, 99, 235, 0.55), transparent 70%),
+        radial-gradient(600px 300px at 100% 0%, rgba(228, 0, 124, 0.6), transparent 70%),
         var(--ink);
     overflow: hidden;
 }
@@ -1028,11 +1018,11 @@
 }
 
 .pj-modal-info h4 {
-    margin: 1.4rem 0 0.6rem;
-    font-size: 0.78rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--muted);
+    margin: 1.5rem 0 0.6rem;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--ink);
 }
 
 .pj-modal-info p {

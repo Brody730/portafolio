@@ -3,41 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Curriculum y línea de tiempo profesional de César Jozet Cruz Ramírez: desarrollo de software, ERP, Linux, automatización e infraestructura.">
-    <title>CV y línea de tiempo | César Jozet Cruz Ramírez</title>
+    <title>CV | César Jozet Cruz Ramírez</title>
+    <meta name="description" content="CV de César Jozet Cruz Ramírez: experiencia en ERP, servidores Linux y automatización, con línea de tiempo laboral.">
+    <meta name="author" content="César Jozet Cruz Ramírez">
+    <meta name="theme-color" content="#e4007c">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://brody730.github.io/portafolio/cv.html">
+    <meta property="og:title" content="CV | César Jozet Cruz Ramírez">
+    <meta property="og:description" content="CV de César Jozet Cruz Ramírez: experiencia en ERP, servidores Linux y automatización, con línea de tiempo laboral.">
+    <meta property="og:image" content="https://brody730.github.io/portafolio/assets/images/jozet-formal.webp">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/page-transitions.css">
+    <link rel="stylesheet" href="css/brand.css">
     <link rel="stylesheet" href="css/cv-skills.css">
     <link rel="stylesheet" href="css/cv-style.css">
 </head>
-<body>
-    <a class="skip-link" href="#contenido-cv">Ir al contenido del CV</a>
-
-    <nav class="navbar" aria-label="Navegación principal">
-        <div class="navbar-container">
-            <a href="index.html" class="logo">Mi<span>Portafolio</span></a>
-            <button class="menu-toggle" id="mobile-menu" type="button" aria-label="Abrir menú" aria-controls="nav-menu" aria-expanded="false">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </button>
-            <ul class="nav-menu" id="nav-menu">
-                <li><a href="index.html" class="nav-link">Inicio</a></li>
-                <li><a href="about.html" class="nav-link">Sobre Mí</a></li>
-                <li><a href="skills.html" class="nav-link">Habilidades</a></li>
-                <li><a href="projects.html" class="nav-link">Proyectos</a></li>
-                <li><a href="cv.html" class="nav-link active" aria-current="page">Mi CV</a></li>
-                <li><a href="contact.html" class="nav-link">Contacto</a></li>
-            </ul>
+<body class="page-cv">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <nav class="site-nav" aria-label="Principal">
+        <div class="wrap">
+            <a href="index.html" class="brand" aria-label="Jozet, inicio">Jozet<b>.</b></a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Abrir menú"><span></span></button>
+            <div class="nav-panel" id="nav-panel">
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="projects.html">Proyectos</a></li>
+                    <li><a href="about.html">Sobre mí</a></li>
+                    <li><a href="skills.html">Habilidades</a></li>
+                    <li><a href="cv.html" aria-current="page">CV</a></li>
+                </ul>
+                <a href="contact.html" class="btn btn-tinta nav-cta"><i class="fas fa-comment-dots" aria-hidden="true"></i> Hablemos</a>
+            </div>
         </div>
     </nav>
 
-    <main id="contenido-cv" class="cv-page">
+    <main id="contenido" class="cv-page">
         <div class="cv-container">
             <header class="cv-heading">
                 <p class="eyebrow">Curriculum profesional · Actualizado en septiembre de 2026</p>
@@ -45,15 +49,15 @@
                 <p class="section-subtitle">Experiencia, promociones y proyectos paralelos presentados sobre una escala mensual real.</p>
 
                 <div class="cv-actions" aria-label="Acciones del curriculum">
-                    <button type="button" class="btn btn-primary" id="print-cv">
+                    <button type="button" class="btn btn-rosa" id="print-cv">
                         <i class="fas fa-print" aria-hidden="true"></i>
                         Imprimir / Guardar PDF
                     </button>
-                    <a href="Yo.html?pdf=1" target="_blank" rel="noopener" class="btn btn-secondary">
+                    <a href="Yo.html?pdf=1" target="_blank" rel="noopener" class="btn btn-linea">
                         <i class="fas fa-file-pdf" aria-hidden="true"></i>
                         Versión compacta
                     </a>
-                    <a href="contact.html" class="btn btn-secondary">
+                    <a href="contact.html" class="btn btn-linea">
                         <i class="fas fa-paper-plane" aria-hidden="true"></i>
                         Contactarme
                     </a>
@@ -519,46 +523,41 @@
     </main>
 
     <footer class="site-footer">
-        <div class="container footer-container">
-            <div class="footer-brand">
-                <a href="index.html" class="footer-logo">Mi<span>Portafolio</span></a>
-                <p>Desarrollo de software, administración de sistemas y automatización de procesos.</p>
-            </div>
-            <div class="footer-column">
-                <h3>Navegación</h3>
-                <ul class="footer-links">
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="about.html">Sobre Mí</a></li>
-                    <li><a href="skills.html">Habilidades</a></li>
-                    <li><a href="projects.html">Proyectos</a></li>
-                    <li><a href="cv.html">Mi CV</a></li>
-                    <li><a href="contact.html">Contacto</a></li>
-                </ul>
-            </div>
-            <div class="footer-column">
-                <h3>Contacto</h3>
-                <ul class="footer-contact">
-                    <li><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:imbestseth@gmail.com">imbestseth@gmail.com</a></li>
-                    <li><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+527831120027">+52 783 112 0027</a></li>
-                    <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Tuxpan, Veracruz</li>
-                </ul>
-            </div>
-            <div class="footer-social">
-                <h3>Sígueme</h3>
-                <div class="footer-social-links">
-                    <a href="https://github.com/Brody730/" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-                    <a href="https://www.linkedin.com/in/jozetramirez" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
-                    <a href="https://x.com/ImJozzcr" aria-label="X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+        <div class="wrap">
+            <div class="footer-top">
+                <div>
+                    <p class="footer-sign">Jozet<b>.</b></p>
+                    <p>Ingeniero de software en Tuxpan, Veracruz. Trabajo de forma remota con negocios y equipos que necesitan software que funcione.</p>
+                </div>
+                <div>
+                    <h3>Páginas</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="projects.html">Proyectos</a></li>
+                        <li><a href="about.html">Sobre mí</a></li>
+                        <li><a href="skills.html">Habilidades</a></li>
+                        <li><a href="cv.html">CV</a></li>
+                        <li><a href="contact.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Encuéntrame</h3>
+                    <ul>
+                        <li><a href="https://wa.me/527831120027?text=Hola%20Jozet%2C%20vi%20tu%20portafolio%20y%20quiero%20platicar%20de%20un%20proyecto" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp</a></li>
+                        <li><a href="mailto:imbestseth@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i> imbestseth@gmail.com</a></li>
+                        <li><a href="https://github.com/Brody730" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+                        <li><a href="https://www.linkedin.com/in/jozetramirez" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a></li>
+                        <li><a href="https://x.com/ImJozzcr" target="_blank" rel="noopener noreferrer"><i class="fab fa-x-twitter" aria-hidden="true"></i> X</a></li>
+                    </ul>
                 </div>
             </div>
-        </div>
-        <div class="footer-bottom">
-            &copy; <span id="footer-year">2026</span> César Jozet Cruz Ramírez. Todos los derechos reservados.
+            <div class="footer-bottom">
+                <span>&copy; <span data-year>2026</span> César Jozet Cruz Ramírez</span>
+                <span>Hecho a mano en Tuxpan, Veracruz</span>
+            </div>
         </div>
     </footer>
-
-    <script src="js/main.js"></script>
-    <script src="js/navigation.js"></script>
+    <script src="js/site.js"></script>
     <script>
         document.getElementById('print-cv').addEventListener('click', function () {
             window.print();

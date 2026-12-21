@@ -161,7 +161,7 @@
                     <p>${esc(p.tagline)}</p>
                     ${chips(p.stack || [], 4)}
                     <div class="pj-card-foot">
-                        <span class="open">Vista previa <i class="fas fa-arrow-right"></i></span>
+                        <span class="open">Vista previa</span>
                         <span class="links">${icons}</span>
                     </div>
                 </div>
@@ -350,31 +350,22 @@
 
     /* ---------------- INICIO (index.html) ---------------- */
     function renderHome() {
-        const grid = document.getElementById('home-projects');
+        const grid = document.getElementById('home-work');
         if (!grid) return;
         const cta = document.getElementById('home-projects-cta');
-        if (cta) cta.textContent = `Ver los ${projects.length} proyectos`;
+        if (cta) cta.lastChild.textContent = ` Ver los ${projects.length} proyectos`;
 
-        grid.innerHTML = projects.filter(p => p.featured).slice(0, 3).map(p => {
-            const l = p.links || {};
-            return `
-            <div class="project-card animate-on-scroll visible home-project" style="--accent:${esc(p.accent)}">
-                <a class="project-image" href="projects.html#${esc(p.id)}" aria-label="Ver ${esc(p.title)}">
-                    <img src="${esc(p.cover)}" alt="${esc(p.title)}" loading="lazy" decoding="async">
-                </a>
-                <div class="project-info">
-                    <span class="home-project-kicker">${esc(p.kicker)}</span>
-                    <h3>${esc(p.title)}</h3>
-                    <p>${esc(p.tagline)}</p>
-                    <div class="project-tags">${(p.stack || []).slice(0, 4).map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
-                    <div class="home-project-links">
-                        <a href="projects.html#${esc(p.id)}"><i class="fas fa-eye"></i> Vista previa</a>
-                        ${l.demo ? `<a href="${esc(l.demo)}" target="_blank" rel="noopener noreferrer"><i class="fas fa-arrow-up-right-from-square"></i> En vivo</a>` : ''}
-                        ${l.repo ? `<a href="${esc(l.repo)}" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Código</a>` : ''}
-                    </div>
+        grid.innerHTML = projects.filter(p => p.featured).map((p, i) => `
+            <a class="work" href="projects.html#${esc(p.id)}" style="--accent:${esc(p.accent)}">
+                <div class="work-media">
+                    <img src="${esc(p.cover)}" alt="Captura de ${esc(p.title)}" loading="${i === 0 ? 'eager' : 'lazy'}" decoding="async">
                 </div>
-            </div>`;
-        }).join('');
+                <div class="work-info">
+                    <h3>${esc(p.title)}</h3>
+                    <span class="status">${esc(p.status)}</span>
+                    <p>${esc(p.tagline)}</p>
+                </div>
+            </a>`).join('');
     }
 
     document.addEventListener('DOMContentLoaded', () => {

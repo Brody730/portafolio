@@ -3,348 +3,167 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Habilidades | Mi Portafolio</title>
-    <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/page-transitions.css">
-    <link rel="stylesheet" href="css/skills.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <title>Habilidades | Jozet Ramírez</title>
+    <meta name="description" content="Tecnologías que uso y dónde las he usado: PHP, Python, Bash, React, PostgreSQL, Linux, AWS y más.">
+    <meta name="author" content="César Jozet Cruz Ramírez">
+    <meta name="theme-color" content="#e4007c">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://brody730.github.io/portafolio/skills.html">
+    <meta property="og:title" content="Habilidades | Jozet Ramírez">
+    <meta property="og:description" content="Tecnologías que uso y dónde las he usado: PHP, Python, Bash, React, PostgreSQL, Linux, AWS y más.">
+    <meta property="og:image" content="https://brody730.github.io/portafolio/assets/images/jozet-portada.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/brand.css">
 </head>
 <body>
-    <!-- Cursor personalizado -->
-    <div class="custom-cursor"></div>
-
-    <!-- Menú de navegación -->
-    <nav class="navbar">
-        <div class="navbar-container">
-            <a href="index.html" class="logo">Mi<span>Portafolio</span></a>
-            <div class="menu-toggle" id="mobile-menu">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <nav class="site-nav" aria-label="Principal">
+        <div class="wrap">
+            <a href="index.html" class="brand" aria-label="Jozet, inicio">Jozet<b>.</b></a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Abrir menú"><span></span></button>
+            <div class="nav-panel" id="nav-panel">
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="projects.html">Proyectos</a></li>
+                    <li><a href="about.html">Sobre mí</a></li>
+                    <li><a href="skills.html" aria-current="page">Habilidades</a></li>
+                    <li><a href="cv.html">CV</a></li>
+                </ul>
+                <a href="contact.html" class="btn btn-tinta nav-cta"><i class="fas fa-comment-dots" aria-hidden="true"></i> Hablemos</a>
             </div>
-            <ul class="nav-menu">
-                <li><a href="index.html" class="nav-link">Inicio</a></li>
-                <li><a href="about.html" class="nav-link">Sobre Mí</a></li>
-                <li><a href="skills.html" class="nav-link active">Habilidades</a></li>
-                <li><a href="projects.html" class="nav-link">Proyectos</a></li>
-                <li><a href="cv.html" class="nav-link">Mi CV</a></li>
-                <li><a href="contact.html" class="nav-link">Contacto</a></li>
-            </ul>
         </div>
     </nav>
 
-    <!-- Sección de Habilidades -->
-    <section class="skills-section">
-        <div class="container">
-            <h1 class="section-title">Mis <span>Habilidades</span></h1>
-            <p class="section-subtitle">Conocimientos y competencias técnicas y humanas</p>
+    <main id="contenido">
+        <header class="page-head">
+            <div class="wrap">
+                <h1>Con qué construyo</h1>
+                <p class="lead">Cada tecnología viene con el lugar donde la usé. Si dice un proyecto, puedes abrirlo y verlo funcionando.</p>
+            </div>
+        </header>
 
-            <div class="skills-container">
-                <!-- Lenguajes de Programación -->
-                <div class="skills-category">
-                    <h2><i class="fas fa-code"></i> Lenguajes de Programación</h2>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fab fa-python"></i>
-                            <h3>Python</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 85%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-php"></i>
-                            <h3>PHP</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 90%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-terminal"></i>
-                            <h3>Shell Scripting</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 70%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-java"></i>
-                            <h3>Java</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 75%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-microchip"></i>
-                            <h3>C</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 70%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-code"></i>
-                            <h3>Dart</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 65%;"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+        <section class="sec" style="padding-top:0" aria-label="Habilidades técnicas">
+            <div class="wrap skill-groups">
+                <article class="skill-group">
+                    <h2><i class="fas fa-code" aria-hidden="true"></i> Lenguajes y backend</h2>
+                    <p>Lo que uso para la lógica, las APIs y los scripts que mantienen todo funcionando.</p>
+                    <ul class="skill-list">
+                        <li>PHP <span>ERP en OnAxis, <a href="projects.html#bugtracker">BugTracker</a></span></li>
+                        <li>Python <span><a href="projects.html#lana">Lana</a> con FastAPI, automatización en Tralix</span></li>
+                        <li>Bash <span><a href="projects.html#mal">MAL</a>, scripts de servidores</span></li>
+                        <li>JavaScript y TypeScript <span><a href="projects.html#live-stage">Live Stage</a>, <a href="projects.html#carrera-emmanuel-3k">Carrera 3K</a></span></li>
+                        <li>Node.js <span>Funciones serverless en <a href="projects.html#cheskoretos">ChesKoretos</a></span></li>
+                        <li>Laravel <span>Proyectos web en PHP</span></li>
+                        <li>Dart <span><a href="projects.html#fur-mariel">App en Flutter</a></span></li>
+                        <li>Java y C <span>Formación universitaria</span></li>
+                    </ul>
+                </article>
+                <article class="skill-group">
+                    <h2><i class="fas fa-database" aria-hidden="true"></i> Bases de datos</h2>
+                    <p>Modelado, consultas y mantenimiento de datos en producción.</p>
+                    <ul class="skill-list">
+                        <li>MySQL y MariaDB <span>ERP, <a href="projects.html#cotizador">CotizadorPro</a>, <a href="projects.html#bugtracker">BugTracker</a></span></li>
+                        <li>PostgreSQL (Supabase) <span><a href="projects.html#carrera-emmanuel-3k">Carrera 3K</a>, <a href="projects.html#cheskoretos">ChesKoretos</a></span></li>
+                        <li>SQLite <span><a href="projects.html#lana">Lana</a></span></li>
+                        <li>Firebase <span>Notificaciones en <a href="projects.html#fur-mariel">app Flutter</a></span></li>
+                        <li>MongoDB <span>Proyectos de práctica</span></li>
+                    </ul>
+                </article>
+                <article class="skill-group">
+                    <h2><i class="fas fa-mobile-screen" aria-hidden="true"></i> Frontend y apps</h2>
+                    <p>Interfaces que se sienten rápidas, en el navegador, en el celular o en escritorio.</p>
+                    <ul class="skill-list">
+                        <li>React <span><a href="projects.html#live-stage">Live Stage</a>, <a href="projects.html#abarrosmart">AbarroSmart</a></span></li>
+                        <li>PWA y Service Workers <span><a href="projects.html#carrera-emmanuel-3k">Carrera 3K</a>, <a href="projects.html#erp-prospectos">PWA de ventas</a></span></li>
+                        <li>HTML y CSS <span><a href="projects.html#biblioteca-biblica-3d">Biblioteca Bíblica 3D</a></span></li>
+                        <li>Three.js <span>Circuito 3D de <a href="projects.html#carrera-emmanuel-3k">Carrera 3K</a></span></li>
+                        <li>Tauri <span>App de escritorio de <a href="projects.html#live-stage">Live Stage</a></span></li>
+                        <li>Flutter <span><a href="projects.html#fur-mariel">Real Fur Mariel</a></span></li>
+                        <li>Angular <span>Nivel básico</span></li>
+                    </ul>
+                </article>
+                <article class="skill-group">
+                    <h2><i class="fas fa-server" aria-hidden="true"></i> Servidores e infraestructura</h2>
+                    <p>Donde empezó todo: que el sistema esté arriba, respaldado y seguro.</p>
+                    <ul class="skill-list">
+                        <li>Linux y Ubuntu Server <span>Tralix, CFE, servidores propios</span></li>
+                        <li>AWS EC2 <span><a href="projects.html#mal">MAL</a></span></li>
+                        <li>Git, GitHub y Actions <span>Instaladores de <a href="projects.html#live-stage">Live Stage</a></span></li>
+                        <li>Vercel, GitHub Pages y HostGator <span>Despliegue de sitios y apps</span></li>
+                        <li>Docker <span>Aprendiendo</span></li>
+                        <li>Ciberseguridad <span>AI CTF 2025, Ethical Hacking, Fortinet FCF</span></li>
+                    </ul>
+                </article>
+                <article class="skill-group wide">
+                    <h2><i class="fas fa-people-group" aria-hidden="true"></i> Lo que no es código</h2>
+                    <p>Trabajar con personas pesa tanto como programar. He dado soporte, coordinado un equipo y explicado sistemas a quien no es técnico.</p>
+                    <ul class="tags">
+                        <li>Comunicación</li>
+                        <li>Inteligencia emocional</li>
+                        <li>Empatía y paciencia</li>
+                        <li>Docencia y mentoría</li>
+                        <li>Pensamiento crítico</li>
+                        <li>Dirección de proyecto</li>
+                        <li>Figma</li>
+                        <li>Diseño y edición de video</li>
+                        <li>Suite Office</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
 
-                <!-- Backend, Frameworks y APIs -->
-                <div class="skills-category">
-                    <h2><i class="fas fa-server"></i> Backend, Frameworks y APIs</h2>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fab fa-html5"></i>
-                            <h3>HTML5</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 95%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-laravel"></i>
-                            <h3>Laravel</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 85%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-plug"></i>
-                            <h3>APIs & Diagnóstico</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 85%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-node-js"></i>
-                            <h3>Node.js (básico)</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 45%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-angular"></i>
-                            <h3>Angular (básico)</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 40%;"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Sistemas Operativos y Servidores -->
-                <div class="skills-category">
-                    <h2><i class="fab fa-linux"></i> Sistemas Operativos y Servidores</h2>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fab fa-linux"></i>
-                            <h3>Linux (Servers)</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 95%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-shield-halved"></i>
-                            <h3>Cyberseguridad</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 80%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-network-wired"></i>
-                            <h3>Soporte Técnico</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 85%;"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Bases de Datos -->
-                <div class="skills-category">
-                    <h2><i class="fas fa-database"></i> Bases de Datos</h2>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <h3>MySQL</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 95%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <h3>MariaDB</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 90%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <h3>PostgreSQL</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 85%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <h3>MongoDB</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 50%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <h3>Firebase</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 40%;"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Herramientas y Frameworks -->
-                <div class="skills-category">
-                    <h2><i class="fas fa-tools"></i> Herramientas y Frameworks</h2>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fab fa-git"></i>
-                            <h3>GitHub</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 95%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-docker"></i>
-                            <h3>Docker</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 60%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-aws"></i>
-                            <h3>AWS</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 45%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-cloud"></i>
-                            <h3>Hosting (HostGator y otros)</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 75%;"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Soft Skills -->
-                <div class="skills-category">
-                    <h2><i class="fas fa-people-group"></i> Soft Skills</h2>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fas fa-comments"></i>
-                            <h3>Comunicación</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 90%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-heart"></i>
-                            <h3>Inteligencia emocional</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 88%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-handshake"></i>
-                            <h3>Empatía y paciencia</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 90%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-chalkboard-teacher"></i>
-                            <h3>Docencia y mentoría</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 85%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-lightbulb"></i>
-                            <h3>Pensamiento crítico</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 85%;"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Extras -->
-                <div class="skills-category">
-                    <h2><i class="fas fa-ellipsis-h"></i> Extras</h2>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fas fa-file-word"></i>
-                            <h3>Suite Office</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 80%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-photo-video"></i>
-                            <h3>Diseño y edición de video</h3>
-                            <div class="skill-progress">
-                                <div class="progress-bar" style="width: 65%;"></div>
-                            </div>
-                        </div>
-                    </div>
+        <section class="cta-final" aria-labelledby="cta-title">
+            <div class="wrap">
+                <h2 id="cta-title" class="display">¿Necesitas alguna de estas?</h2>
+                <p>Cuéntame tu proyecto y te digo con qué lo haría y cuánto tiempo tomaría.</p>
+                <div class="btn-row">
+                    <a href="https://wa.me/527831120027?text=Hola%20Jozet%2C%20vi%20tu%20portafolio%20y%20quiero%20platicar%20de%20un%20proyecto" class="btn btn-tinta" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i> Escríbeme por WhatsApp</a>
+                    <a href="contact.html" class="btn btn-blanco"><i class="fas fa-envelope" aria-hidden="true"></i> Ir a contacto</a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <footer class="site-footer">
-        <div class="container footer-container">
-            <div class="footer-brand">
-                <a href="index.html" class="footer-logo">Mi<span>Portafolio</span></a>
-                <p>Creo experiencias digitales centradas en el usuario, combinando diseño elegante y arquitectura escalable.</p>
-            </div>
-            <div class="footer-column">
-                <h3>Navegación</h3>
-                <ul class="footer-links">
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="about.html">Sobre Mí</a></li>
-                    <li><a href="skills.html">Habilidades</a></li>
-                    <li><a href="projects.html">Proyectos</a></li>
-                    <li><a href="cv.html">Mi CV</a></li>
-                    <li><a href="contact.html">Contacto</a></li>
-                </ul>
-            </div>
-            <div class="footer-column">
-                <h3>Contacto</h3>
-                <ul class="footer-contact">
-                    <li><i class="fas fa-envelope"></i> <a href="mailto:imbestseth@gmail.com">imbestseth@gmail.com</a></li>
-                    <li><i class="fas fa-phone"></i> <a href="tel:+527831120027">+52 783 112 0027</a></li>
-                    <li><i class="fas fa-map-marker-alt"></i> Tuxpan, Veracruz</li>
-                </ul>
-            </div>
-            <div class="footer-social">
-                <h3>Sígueme</h3>
-                <div class="footer-social-links">
-                    <a href="https://github.com/Brody730/" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/jozetramirez" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="https://x.com/ImJozzcr" aria-label="X"><i class="fab fa-x"></i></a>
+        <div class="wrap">
+            <div class="footer-top">
+                <div>
+                    <p class="footer-sign">Jozet<b>.</b></p>
+                    <p>Ingeniero de software en Tuxpan, Veracruz. Trabajo de forma remota con negocios y equipos que necesitan software que funcione.</p>
+                </div>
+                <div>
+                    <h3>Páginas</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="projects.html">Proyectos</a></li>
+                        <li><a href="about.html">Sobre mí</a></li>
+                        <li><a href="skills.html">Habilidades</a></li>
+                        <li><a href="cv.html">CV</a></li>
+                        <li><a href="contact.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Encuéntrame</h3>
+                    <ul>
+                        <li><a href="https://wa.me/527831120027?text=Hola%20Jozet%2C%20vi%20tu%20portafolio%20y%20quiero%20platicar%20de%20un%20proyecto" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp</a></li>
+                        <li><a href="mailto:imbestseth@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i> imbestseth@gmail.com</a></li>
+                        <li><a href="https://github.com/Brody730" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+                        <li><a href="https://www.linkedin.com/in/jozetramirez" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a></li>
+                        <li><a href="https://x.com/ImJozzcr" target="_blank" rel="noopener noreferrer"><i class="fab fa-x-twitter" aria-hidden="true"></i> X</a></li>
+                    </ul>
                 </div>
             </div>
-        </div>
-        <div class="footer-bottom">
-            &copy; <span id="footer-year">2025</span> Cesar Jozet Cruz Ramirez. Todos los derechos reservados.
+            <div class="footer-bottom">
+                <span>&copy; <span data-year>2026</span> César Jozet Cruz Ramírez</span>
+                <span>Hecho a mano en Tuxpan, Veracruz</span>
+            </div>
         </div>
     </footer>
-
-    <script src="js/main.js"></script>
-    <script src="js/animations.js"></script>
-    <script src="js/skills.js"></script>
+    <script src="js/site.js"></script>
 </body>
 </html>

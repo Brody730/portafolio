@@ -3,50 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Proyectos | Jozet Ramirez · Desarrollador Full Stack</title>
-    <meta name="description" content="Proyectos de Jozet Ramirez: Live Stage Assistant, Carrera Emmanuel 3K, AbarroSmart, ChesKoretos y más. Capturas reales y demos en vivo.">
+    <title>Proyectos | Jozet Ramírez</title>
+    <meta name="description" content="Proyectos de Jozet Ramírez: Live Stage Assistant, Carrera Emmanuel 3K, AbarroSmart, ChesKoretos y más. Capturas reales y demos en vivo.">
+    <meta name="author" content="César Jozet Cruz Ramírez">
+    <meta name="theme-color" content="#e4007c">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Proyectos | Jozet Ramirez">
-    <meta property="og:description" content="Apps reales con capturas y demos en vivo: PWAs offline, punto de venta con IA, software para alabanza y más.">
     <meta property="og:url" content="https://brody730.github.io/portafolio/projects.html">
+    <meta property="og:title" content="Proyectos | Jozet Ramírez">
+    <meta property="og:description" content="Proyectos de Jozet Ramírez: Live Stage Assistant, Carrera Emmanuel 3K, AbarroSmart, ChesKoretos y más. Capturas reales y demos en vivo.">
     <meta property="og:image" content="https://brody730.github.io/portafolio/assets/images/projects/live-stage-escenario.webp">
-    <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/page-transitions.css">
-    <link rel="stylesheet" href="css/projects-showcase.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/brand.css">
+    <link rel="stylesheet" href="css/projects-showcase.css">
 </head>
-<body>
-    <!-- Cursor personalizado -->
-    <div class="custom-cursor"></div>
-
-    <!-- Menú de navegación -->
-    <nav class="navbar">
-        <div class="navbar-container">
-            <a href="index.html" class="logo">Mi<span>Portafolio</span></a>
-            <div class="menu-toggle" id="mobile-menu">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
+<body class="nav-on-dark">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <nav class="site-nav" aria-label="Principal">
+        <div class="wrap">
+            <a href="index.html" class="brand" aria-label="Jozet, inicio">Jozet<b>.</b></a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Abrir menú"><span></span></button>
+            <div class="nav-panel" id="nav-panel">
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="projects.html" aria-current="page">Proyectos</a></li>
+                    <li><a href="about.html">Sobre mí</a></li>
+                    <li><a href="skills.html">Habilidades</a></li>
+                    <li><a href="cv.html">CV</a></li>
+                </ul>
+                <a href="contact.html" class="btn btn-tinta nav-cta"><i class="fas fa-comment-dots" aria-hidden="true"></i> Hablemos</a>
             </div>
-            <ul class="nav-menu">
-                <li><a href="index.html" class="nav-link">Inicio</a></li>
-                <li><a href="about.html" class="nav-link">Sobre Mí</a></li>
-                <li><a href="skills.html" class="nav-link">Habilidades</a></li>
-                <li><a href="projects.html" class="nav-link active">Proyectos</a></li>
-                <li><a href="cv.html" class="nav-link">Mi CV</a></li>
-                <li><a href="contact.html" class="nav-link">Contacto</a></li>
-            </ul>
         </div>
     </nav>
 
-    <main class="pj-page">
+    <main class="pj-page" id="contenido">
         <!-- Hero -->
         <header class="pj-hero">
-            <div class="container">
-                <span class="pj-eyebrow"><span class="dot"></span> Proyectos reales, capturas reales</span>
-                <h1>Software que ya está <em>funcionando en la calle</em>.</h1>
+            <div class="wrap">
+                <span class="pj-eyebrow"><span class="dot" aria-hidden="true"></span> Proyectos reales, capturas reales</span>
+                <h1>Software que ya está funcionando en la calle.</h1>
                 <p class="pj-hero-lead">Apps que usan iglesias, negocios locales, equipos de ventas y corredores. Desde una app de escritorio que escucha el tono en vivo hasta un punto de venta con IA. Abre cualquier proyecto para ver capturas o probar la demo en vivo.</p>
                 <div class="pj-hero-actions">
                     <a href="#destacados" class="pj-btn pj-btn-primary"><i class="fas fa-star"></i> Ver destacados</a>
@@ -60,10 +59,9 @@
 
         <!-- Casos de estudio -->
         <section class="pj-section" id="destacados">
-            <div class="container">
+            <div class="wrap">
                 <div class="pj-section-head">
                     <div>
-                        <span class="pj-label">Casos de estudio</span>
                         <h2>Productos completos, de la idea al despliegue</h2>
                     </div>
                     <p>Cada uno resuelve un problema concreto para gente real. Haz clic en la imagen para ver más capturas o en <strong>Ver en vivo</strong> para usarlo.</p>
@@ -74,10 +72,9 @@
 
         <!-- Todos los proyectos -->
         <section class="pj-section" id="todos" style="padding-top:0">
-            <div class="container">
+            <div class="wrap">
                 <div class="pj-section-head">
                     <div>
-                        <span class="pj-label">Todo el trabajo</span>
                         <h2>Más proyectos</h2>
                     </div>
                     <div class="pj-filters" id="pj-filters" role="group" aria-label="Filtrar proyectos"></div>
@@ -88,7 +85,7 @@
 
         <!-- CTA -->
         <section class="pj-cta">
-            <div class="container">
+            <div class="wrap">
                 <div class="pj-cta-box">
                     <div>
                         <h2>¿Tu negocio necesita algo así?</h2>
@@ -114,46 +111,41 @@
     </div>
 
     <footer class="site-footer">
-        <div class="container footer-container">
-            <div class="footer-brand">
-                <a href="index.html" class="footer-logo">Mi<span>Portafolio</span></a>
-                <p>Creo experiencias digitales centradas en el usuario, combinando diseño elegante y arquitectura escalable.</p>
-            </div>
-            <div class="footer-column">
-                <h3>Navegación</h3>
-                <ul class="footer-links">
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="about.html">Sobre Mí</a></li>
-                    <li><a href="skills.html">Habilidades</a></li>
-                    <li><a href="projects.html">Proyectos</a></li>
-                    <li><a href="cv.html">Mi CV</a></li>
-                    <li><a href="contact.html">Contacto</a></li>
-                </ul>
-            </div>
-            <div class="footer-column">
-                <h3>Contacto</h3>
-                <ul class="footer-contact">
-                    <li><i class="fas fa-envelope"></i> <a href="mailto:imbestseth@gmail.com">imbestseth@gmail.com</a></li>
-                    <li><i class="fas fa-phone"></i> <a href="tel:+527831120027">+52 783 112 0027</a></li>
-                    <li><i class="fas fa-map-marker-alt"></i> Tuxpan, Veracruz</li>
-                </ul>
-            </div>
-            <div class="footer-social">
-                <h3>Sígueme</h3>
-                <div class="footer-social-links">
-                    <a href="https://github.com/Brody730/" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/jozetramirez" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="https://x.com/ImJozzcr" aria-label="X"><i class="fab fa-x"></i></a>
+        <div class="wrap">
+            <div class="footer-top">
+                <div>
+                    <p class="footer-sign">Jozet<b>.</b></p>
+                    <p>Ingeniero de software en Tuxpan, Veracruz. Trabajo de forma remota con negocios y equipos que necesitan software que funcione.</p>
+                </div>
+                <div>
+                    <h3>Páginas</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="projects.html">Proyectos</a></li>
+                        <li><a href="about.html">Sobre mí</a></li>
+                        <li><a href="skills.html">Habilidades</a></li>
+                        <li><a href="cv.html">CV</a></li>
+                        <li><a href="contact.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Encuéntrame</h3>
+                    <ul>
+                        <li><a href="https://wa.me/527831120027?text=Hola%20Jozet%2C%20vi%20tu%20portafolio%20y%20quiero%20platicar%20de%20un%20proyecto" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp</a></li>
+                        <li><a href="mailto:imbestseth@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i> imbestseth@gmail.com</a></li>
+                        <li><a href="https://github.com/Brody730" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+                        <li><a href="https://www.linkedin.com/in/jozetramirez" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a></li>
+                        <li><a href="https://x.com/ImJozzcr" target="_blank" rel="noopener noreferrer"><i class="fab fa-x-twitter" aria-hidden="true"></i> X</a></li>
+                    </ul>
                 </div>
             </div>
-        </div>
-        <div class="footer-bottom">
-            &copy; <span id="footer-year">2025</span> Cesar Jozet Cruz Ramirez. Todos los derechos reservados.
+            <div class="footer-bottom">
+                <span>&copy; <span data-year>2026</span> César Jozet Cruz Ramírez</span>
+                <span>Hecho a mano en Tuxpan, Veracruz</span>
+            </div>
         </div>
     </footer>
-
-    <script src="js/main.js"></script>
-    <script src="js/navigation.js"></script>
+    <script src="js/site.js"></script>
     <script src="js/projects-data.js"></script>
     <script src="js/projects.js"></script>
 </body>
