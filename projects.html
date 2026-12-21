@@ -3,11 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mis Proyectos | Mi Portafolio</title>
+    <title>Proyectos | Jozet Ramirez · Desarrollador Full Stack</title>
+    <meta name="description" content="Proyectos de Jozet Ramirez: Live Stage Assistant, Carrera Emmanuel 3K, AbarroSmart, ChesKoretos y más. Capturas reales y demos en vivo.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Proyectos | Jozet Ramirez">
+    <meta property="og:description" content="Apps reales con capturas y demos en vivo: PWAs offline, punto de venta con IA, software para alabanza y más.">
+    <meta property="og:url" content="https://brody730.github.io/portafolio/projects.html">
+    <meta property="og:image" content="https://brody730.github.io/portafolio/assets/images/projects/live-stage-escenario.webp">
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/page-transitions.css">
-    <link rel="stylesheet" href="css/projects.css">
+    <link rel="stylesheet" href="css/projects-showcase.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
@@ -35,173 +41,77 @@
         </div>
     </nav>
 
-    <!-- Sección de Proyectos -->
-    <section class="projects-section">
-        <div class="container">
-            <h1 class="section-title">Mis <span>Proyectos</span></h1>
-            <p class="section-subtitle">Proyectos reales, académicos y personales que muestran mi evolución profesional.</p>
-
-            <div class="projects-filter">
-                <button class="filter-btn active" data-filter="all">Todos</button>
-                <button class="filter-btn" data-filter="web">Web</button>
-                <button class="filter-btn" data-filter="app">Apps</button>
+    <main class="pj-page">
+        <!-- Hero -->
+        <header class="pj-hero">
+            <div class="container">
+                <span class="pj-eyebrow"><span class="dot"></span> Proyectos reales, capturas reales</span>
+                <h1>Software que ya está <em>funcionando en la calle</em>.</h1>
+                <p class="pj-hero-lead">Apps que usan iglesias, negocios locales, equipos de ventas y corredores. Desde una app de escritorio que escucha el tono en vivo hasta un punto de venta con IA. Abre cualquier proyecto para ver capturas o probar la demo en vivo.</p>
+                <div class="pj-hero-actions">
+                    <a href="#destacados" class="pj-btn pj-btn-primary"><i class="fas fa-star"></i> Ver destacados</a>
+                    <a href="#todos" class="pj-btn pj-btn-ghost"><i class="fas fa-grip"></i> Todos los proyectos</a>
+                    <a href="https://github.com/Brody730" target="_blank" rel="noopener noreferrer" class="pj-btn pj-btn-ghost"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+                <div class="pj-stats" id="pj-stats" aria-label="Resumen"></div>
+                <div class="pj-marquee" id="pj-marquee" aria-label="Tecnologías"></div>
             </div>
+        </header>
 
-            <div class="projects-grid">
-                <div class="project-card animate-on-scroll" data-category="web">
-                    <div class="project-image">
-                        <!-- Placeholder visual — reemplaza con un <img> si tienes screenshot real -->
-                        <div class="project-placeholder gradient-blue">
-                            <i class="fas fa-globe"></i>
-                            <span>Portafolio</span>
-                        </div>
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/Brody730/portafolio" class="project-link" title="Ver en GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
-                                <a href="index.html" class="project-link" title="Ver sitio web"><i class="fas fa-external-link-alt"></i></a>
-                            </div>
-                        </div>
+        <!-- Casos de estudio -->
+        <section class="pj-section" id="destacados">
+            <div class="container">
+                <div class="pj-section-head">
+                    <div>
+                        <span class="pj-label">Casos de estudio</span>
+                        <h2>Productos completos, de la idea al despliegue</h2>
                     </div>
-                    <div class="project-info">
-                        <h3>Portafolio ⭐</h3>
-                        <p>Proyecto personal de portafolio web desarrollado con HTML, CSS y JavaScript. Presenta mis habilidades técnicas, proyectos reales y evolución como desarrollador en un proyecto vivo.</p>
-                        <p><strong>Rol:</strong> Identidad profesional · <strong>Estado:</strong> En desarrollo activo · “Este proyecto crece conmigo”.</p>
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                    </div>
+                    <p>Cada uno resuelve un problema concreto para gente real. Haz clic en la imagen para ver más capturas o en <strong>Ver en vivo</strong> para usarlo.</p>
                 </div>
+                <div id="pj-featured"></div>
+            </div>
+        </section>
 
-                <div class="project-card animate-on-scroll" data-category="web">
-                    <div class="project-image">
-                        <div class="project-placeholder gradient-green">
-                            <i class="fab fa-php"></i>
-                            <span>CotizadorPro</span>
-                        </div>
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/Brody730/cotizaciones" class="project-link" title="Ver en GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
-                                <a href="https://jozetrairez.infinityfree.me/cotizaciones/" class="project-link" title="Ver sitio web" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i></a>
-                            </div>
-                        </div>
+        <!-- Todos los proyectos -->
+        <section class="pj-section" id="todos" style="padding-top:0">
+            <div class="container">
+                <div class="pj-section-head">
+                    <div>
+                        <span class="pj-label">Todo el trabajo</span>
+                        <h2>Más proyectos</h2>
                     </div>
-                    <div class="project-info">
-                        <h3>CotizadorPro ✅</h3>
-                        <p>Sistema de cotizaciones desarrollado en PHP que genera cálculos de precios de forma dinámica. Proyecto funcional en producción con lógica de negocio y validaciones backend.</p>
-                        <p><strong>Rol:</strong> Proyecto funcional / real · <strong>Estado:</strong> Terminado.</p>
-                        <div class="project-tags">
-                            <span>PHP</span>
-                            <span>Backend</span>
-                            <span>Lógica de negocio</span>
-                        </div>
-                    </div>
+                    <div class="pj-filters" id="pj-filters" role="group" aria-label="Filtrar proyectos"></div>
                 </div>
+                <div class="pj-grid" id="pj-grid"></div>
+            </div>
+        </section>
 
-                <div class="project-card animate-on-scroll" data-category="web">
-                    <div class="project-image">
-                        <div class="project-placeholder gradient-purple">
-                            <i class="fab fa-js"></i>
-                            <span>Demo Bisson</span>
-                        </div>
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/Brody730/demobisson" class="project-link" title="Ver en GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
-                                <a href="https://demobisson.vercel.app" class="project-link" title="Ver demo" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i></a>
-                            </div>
-                        </div>
+        <!-- CTA -->
+        <section class="pj-cta">
+            <div class="container">
+                <div class="pj-cta-box">
+                    <div>
+                        <h2>¿Tu negocio necesita algo así?</h2>
+                        <p>Puntos de venta, PWAs que funcionan sin internet, sistemas internos, integraciones con IA o un sitio que venda. Cuéntame la idea y te digo cómo la haría.</p>
                     </div>
-                    <div class="project-info">
-                        <h3>Demo Bisson</h3>
-                        <p>Proyecto demostrativo enfocado en despliegue de aplicaciones web con Vercel. Muestra mi capacidad para configurar builds y publicar frontends en producción.</p>
-                        <p><strong>Rol:</strong> Deployment + frontend moderno · <strong>Estado:</strong> Demo funcional.</p>
-                        <div class="project-tags">
-                            <span>JavaScript</span>
-                            <span>Vercel</span>
-                            <span>Deployment</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card animate-on-scroll" data-category="web">
-                    <div class="project-image">
-                        <div class="project-placeholder gradient-teal">
-                            <i class="fas fa-building"></i>
-                            <span>TLATEC</span>
-                        </div>
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/Brody730/teteocan-landing-page" class="project-link" title="Ver en GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
-                                <a href="https://tlatec.teteocan.com" class="project-link" title="Ver sitio web" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>TLATEC</h3>
-                        <p>Landing page desarrollada para Teteocan Technologies. El trabajo completo continuó en un repositorio privado por políticas internas, este repo queda como referencia de la primera etapa.</p>
-                        <p><strong>Rol:</strong> Experiencia real con empresa · <strong>Estado:</strong> Parcial (NDA).</p>
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                            <span>NDA</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card animate-on-scroll" data-category="web">
-                    <div class="project-image">
-                        <div class="project-placeholder gradient-orange">
-                            <i class="fab fa-sass"></i>
-                            <span>Escuela</span>
-                        </div>
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/Brody730/escuela" class="project-link" title="Ver en GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
-                                <a href="contact.html" class="project-link" title="Solicitar detalles"><i class="fas fa-paper-plane"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>Escuela</h3>
-                        <p>Proyecto académico en desarrollo enfocado en la aplicación práctica de conceptos de frontend y estilos con SCSS.</p>
-                        <p><strong>Rol:</strong> Proyecto académico · <strong>Estado:</strong> En progreso.</p>
-                        <div class="project-tags">
-                            <span>Frontend</span>
-                            <span>SCSS</span>
-                            <span>En progreso</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card animate-on-scroll" data-category="app">
-                    <div class="project-image">
-                        <div class="project-placeholder gradient-pink">
-                            <i class="fas fa-mobile-alt"></i>
-                            <span>Real Fur Mariel</span>
-                        </div>
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/Brody730/Real_fur_mariel" class="project-link" title="Ver en GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
-                                <a href="contact.html" class="project-link" title="Solicitar detalles"><i class="fas fa-paper-plane"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>Real_Fur_Mariel ❤️</h3>
-                        <p>Aplicación personal desarrollada con Flutter. Incluye un carrusel interactivo y un contador que calcula el tiempo transcurrido desde una fecha significativa.</p>
-                        <p><strong>Rol:</strong> Proyecto personal creativo · <strong>Estado:</strong> En desarrollo.</p>
-                        <div class="project-tags">
-                            <span>Flutter</span>
-                            <span>Dart</span>
-                            <span>UX</span>
-                        </div>
+                    <div class="pj-hero-actions" style="margin-top:0">
+                        <a href="contact.html" class="pj-btn pj-btn-primary"><i class="fas fa-paper-plane"></i> Hablemos</a>
+                        <a href="cv.html" class="pj-btn pj-btn-ghost"><i class="fas fa-file-alt"></i> Ver mi CV</a>
                     </div>
                 </div>
             </div>
+        </section>
+    </main>
+
+    <!-- Modal de vista previa -->
+    <div class="pj-modal" id="pj-modal" aria-hidden="true">
+        <div class="pj-modal-backdrop"></div>
+        <div class="pj-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="pj-modal-title">
+            <button type="button" class="pj-modal-close" aria-label="Cerrar"><i class="fas fa-xmark"></i></button>
+            <div class="pj-modal-stage"></div>
+            <div class="pj-modal-info"></div>
         </div>
-    </section>
+    </div>
 
     <footer class="site-footer">
         <div class="container footer-container">
@@ -244,6 +154,7 @@
 
     <script src="js/main.js"></script>
     <script src="js/navigation.js"></script>
+    <script src="js/projects-data.js"></script>
     <script src="js/projects.js"></script>
 </body>
 </html>
